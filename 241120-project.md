@@ -1,6 +1,6 @@
-첫번째 기획그림     
-=============
-1. 그림     
+# 기획 이미지
+> 202210641 김효민
+    
 ![image](https://github.com/user-attachments/assets/112daf4f-197d-46ef-a52b-09645d3f99af)
 
 2. 라즈베리파이에 넣을 코드
@@ -167,3 +167,6 @@ GPIO.cleanup()
 
 </pre>
 </code>
+
+# AI 학습
+> 202210645 조민기
