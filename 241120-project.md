@@ -170,3 +170,15 @@ GPIO.cleanup()
 
 # AI 학습
 > 202210645 조민기
+
+1. 사진, 라벨링 데이터 사용 
+    1. train 데이터 약 5000장 
+    2. validation 데이터 약 5000장
+2. yolov8n 사용
+    1. vscode사용 yolov8-env\Scripts\activate로 가상환경 접속
+    2. yolo train [[model=yolov8n.pt](http://model=yolov8n.pt/)](http://model=yolov8n.pt/) data="C:/Users/embeded system/project/dataset/data.yaml" epochs=30 batch=16 imgsz=640
+        1. train 
+        2. data 저장할 위치 지정
+        3. epoch 전체 데이터셋 학습 횟수 지정
+        4. batch 
+        5. imgsz 이미지 사이즈 지정
